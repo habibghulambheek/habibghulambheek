@@ -1,106 +1,81 @@
+![Profile Views](https://komarev.com/ghpvc/?username=habibghulambheek&color=blue&style=flat-square&label=Profile+Views)
+
 # Habib Ghulam Bheek
 
-I build intelligent AI systems backed by rigorous ML fundamentals — from computer vision pipelines and medical imaging classifiers to full-stack applications deployed at scale. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, serving as a Teaching Assistant for Database Systems, and interning at DigitalTribe.dev on production AI/ML systems.
-
-## What I work with
-
-**Core Stack:** Python · PyTorch · TensorFlow · EfficientNet · Grad-CAM  
-**Computer Vision:** OpenCV · YOLOv8 · Image Classification · Medical Imaging  
-**ML/Data:** scikit-learn · CatBoost · Pandas · NumPy · Matplotlib · Comet ML  
-**LLMs & Generative AI:** Transformers · Generative Models  
-**Web & Backend:** FastAPI · Node.js · Express · React · PostgreSQL · SQLite  
-**Deployment:** HuggingFace Spaces · Docker · Streamlit
-
-## Selected Projects
-
-### **DRNet-B0 — Medical Imaging & Computer Vision**
-Diabetic retinopathy grading system fine-tuned on EfficientNet-B0 (APTOS 2019 dataset), achieving a Quadratic Weighted Kappa score of **0.904**. Features custom Grad-CAM implementation via PyTorch hooks, experiment tracking via Comet ML, and is deployed live on HuggingFace Spaces.
-
-**Stack:** PyTorch · EfficientNet · Grad-CAM · Comet ML  
-**GitHub:** [Diabetic_Retinopathy](https://github.com/habibghulambheek/Diabetic_Retinopathy)  
-**Live Demo:** [HuggingFace Spaces](#)
+I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and interning at DigitalTribe.dev on production AI/ML systems.
 
 ---
+### What I work with
 
-### **Music Generator — Generative AI & Sequence Modeling**
-AI-powered music generation project using deep learning for creative composition.
-
-**Stack:** TensorFlow · Keras · LSTM  
-**GitHub:** [Irish_Music_Generator](https://github.com/habibghulambheek/Irish_Music_Generator)
-
----
-
-### **Emotion-Based Music Recommender — Computer Vision**
-Intelligent desktop application that detects facial expressions and recommends music in real-time.
-
-**Stack:** OpenCV · Python · Face Detection  
-**GitHub:** [Emotion-Based-Music-Recommender](https://github.com/habibghulambheek/Emotion-Based-Music-Recommender)
-
----
-
-### **Telecom Customer Churn Detector — Machine Learning**
-Predicts customer churn based on demographic and service usage patterns with a clean Tkinter GUI for model experimentation.
-
-**Stack:** scikit-learn · Pandas · Tkinter  
-**GitHub:** [Churn_detector](https://github.com/habibghulambheek/Churn_detector)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat&logo=openai&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 ---
+### GitHub Stats
 
-### **Digit Classification — Deep Learning**
-CNN-based handwritten digit recognition on MNIST with architecture comparison (fully connected vs. custom CNN) served through a full-stack web application.
+<div align="center">
 
-**Stack:** TensorFlow · Keras · Flask  
-**GitHub:** [Digit_Classifier](https://github.com/habibghulambheek/Digit_Classifier)
+![GitHub Streak](https://streak-stats.demolab.com?user=habibghulambheek&theme=dark)
 
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=habibghulambheek&theme=github-dark)
+
+</div>
+
+### Projects
+
+- **[DRNet-B0](https://github.com/habibghulambheek/Diabetic_Retinopathy)** — Diabetic retinopathy grading system fine-tuned on EfficientNet-B0 (APTOS 2019), QWK: 0.904. Custom Grad-CAM via PyTorch hooks, experiment tracking via Comet ML, deployed on HuggingFace Spaces. `PyTorch · EfficientNet · Grad-CAM · Comet ML`
+
+- **[Music Generator](https://github.com/habibghulambheek/Irish_Music_Generator)** — AI-powered music generation using deep learning for creative composition. `TensorFlow · Keras · LSTM`
+
+- **[Emotion-Based Music Recommender](https://github.com/habibghulambheek/Emotion-Based-Music-Recommender)** — Desktop app that detects facial expressions and recommends music in real-time. `OpenCV · Python · Face Detection`
+
+- **[Telecom Customer Churn Detector](https://github.com/habibghulambheek/Churn_detector)** — Predicts customer churn from demographic and service usage patterns with a Tkinter GUI. `scikit-learn · Pandas · Tkinter`
+
+- **[Digit Classifier](https://github.com/habibghulambheek/Digit_Classifier)** — CNN-based handwritten digit recognition on MNIST served through a full-stack web app. `TensorFlow · Keras · Flask`
+
+- **[Eduvia](https://github.com/habibghulambheek/Eduvia)** — Academic notes sharing platform for students to upload and discover course materials by semester. `Node.js · Express · PostgreSQL`
+
+- **[Hostel Management System](https://github.com/habibghulambheek/Hostel_Management_System)** — Relational database system managing hostel operations: residents, rooms, fees, mess, and inventory. `SQL · Database Design`
 ---
-
-### **Eduvia — Full-Stack Web Development**
-Academic notes sharing platform where students upload, discover, and discuss course materials organized by semester.
-
-**Stack:** Node.js · Express · PostgreSQL · React  
-**GitHub:** [Eduvia](https://github.com/habibghulambheek/Eduvia)
-
----
-
-### **Hostel Management System — Database Design**
-Relational database system managing university hostel operations: residents, rooms, employees, inventory, mess services, fees, and departments.
-
-**Stack:** SQL · Database Design  
-**GitHub:** [Hostel_Management_System](https://github.com/habibghulambheek/Hostel_Management_System)
-
----
-
-### **Cryptography System — Software Architecture**
-Modular encryption/decryption system implementing 6 classical ciphers with role-based user management, built on OOP principles with polymorphism and testability.
-
-**Stack:** C++ · OOP · Software Design  
-**GitHub:** [Cryptography_System](https://github.com/habibghulambheek/Cryptography_System)
-
----
-
-## Academic & Achievements
-
-- **BS Information Technology** — PUCIT (6th Semester)
-- **CGPA:** 3.89 / 4.0
-- **HEC Honeyear Scholar** — Merit-based scholarship
-- **Teaching Assistant** — Database Systems under Dr. Asif Sohail
-- **AI/ML Intern** — DigitalTribe.dev (Growth Marketing AI)
-
-## Other Work
+### Other Work
 
 - [LeetCode Solutions](https://github.com/habibghulambheek/leetcode-solutions) — DSA & algorithm practice
 - [Regression Models from Scratch](https://github.com/habibghulambheek/Regression_Models_From_Scratch) — ML fundamentals
 - [MalignoScan](https://github.com/habibghulambheek/MalignoScan) — Breast cancer classification
 - [MemoryFlip](https://github.com/habibghulambheek/MemoryFlip) — Mobile game development
 - [TicTacToe](https://github.com/habibghulambheek/TicTacToe) — Game development
+---
+### Other Details
 
-## Get in touch
+BS Information Technology — PUCIT (6th Semester)</br>
+CGPA: 3.89 / 4.0</br>
+HEC Honhaar Scholar — Merit-based scholarship<br>
+Teaching Assistant — Database Systems under Dr. Asif Sohail</br>
+AI/ML Intern — DigitalTribe.dev
 
-📧 **Email:** HabibGhulam066@gmail.com  
-🔗 **LinkedIn:** [linkedin.com/in/habib-ghulam-bheek](https://www.linkedin.com/in/habib-ghulam-bheek-294700292/)  
-💻 **GitHub:** [@habibghulambheek](https://github.com/habibghulambheek)  
-🎯 **LeetCode:** [Habib_Ghulam_Bheek](https://leetcode.com/u/Habib_Ghulam_Bheek/)
+---
+### Get in touch
+
+📧 HabibGhulam066@gmail.com
+🔗 [linkedin.com/in/habib-ghulam-bheek](https://www.linkedin.com/in/habib-ghulam-bheek-294700292/)
+🎯 [Habib_Ghulam_Bheek](https://leetcode.com/u/Habib_Ghulam_Bheek/)
+📱 03265903101
 
 ---
 
-*Open to internships, research collaborations, and AI/ML engineering roles — especially where I get to build systems that actually ship and impact users.*
+*Open to internships, research collaborations, and AI/ML engineering roles.*
