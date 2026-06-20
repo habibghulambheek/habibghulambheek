@@ -66,7 +66,7 @@ BS Information Technology — PUCIT (6th Semester)</br>
 CGPA: 3.89 / 4.0</br>
 HEC Honhaar Scholar — Merit-based scholarship<br>
 Teaching Assistant — Database Systems under Dr. Asif Sohail</br>
-AI/ML Intern — DigitalTribe.dev
+Associate Software Eingineer — DigitalTribe.dev
 
 ---
 ### Get in touch
