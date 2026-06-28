@@ -2,7 +2,7 @@
 
 # Habib Ghulam Bheek
 
-I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and interning at DigitalTribe.dev on production AI/ML systems.
+I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and working as an ASE at DigitalTribe.dev on production AI/ML systems.
 
 ---
 ### What I work with
