@@ -16,15 +16,14 @@
 
 ## About
 
-I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and working as an ASE at DigitalTribe.dev on production AI/ML systems.
-<br>
+I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and completed a three month AI Software Engineering internship at DigitalTribe.dev, working on production AI/ML systems.
 ## Other Details
 
 - **BS Information Technology** — PUCIT (7th Semester)
 - **CGPA:** 3.88 / 4.0
 - **HEC Honhaar Scholar** — Merit-based scholarship
 - **Teaching Assistant** — Database Systems, under Dr. Asif Sohail
-- **Associate Software Engineer** — DigitalTribe.dev
+- **AI Software Engineering Intern**, DigitalTribe.dev
 - **Recipient** — PM Laptop Scheme
 
 ## Stack
