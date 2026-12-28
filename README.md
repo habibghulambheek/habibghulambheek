@@ -2,7 +2,7 @@
 
 # Habib Ghulam Bheek Fareed
 
-### ML engineer who likes shipping things, not just training them
+### Backend & Applied AI engineer who likes shipping things, not just training them
 
 ![Profile Views](https://komarev.com/ghpvc/?username=habibghulambheek&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
 
@@ -16,46 +16,51 @@
 
 ## About
 
-I build ML projects end-to-end, from training to live deployment. My recent work spans medical image classification, music generation, and churn prediction. Currently a 6th-semester IT student at PUCIT with a 3.89 CGPA, served as a Teaching Assistant for Database Systems, and completed a three month AI Software Engineering internship at DigitalTribe.dev, working on production AI/ML systems.
-## Other Details
+I build backend services, data pipelines, and applied AI systems end-to-end — from training and evaluation to REST APIs and live deployments. My recent work spans computer vision (virtual try-on & medical imaging), FastAPI backends, RAG pipelines, and LangGraph agents.
 
-- **BS Information Technology** — PUCIT (7th Semester)
-- **CGPA:** 3.88 / 4.0
+Currently a final-year BS Information Technology student at **PUCIT, University of the Punjab** (graduating Jun 2027, **3.88 CGPA**). Previously completed a three-month **AI Intern** role at **DigitalTribe.dev** and served as a Teaching Assistant for **Database Systems** and **Parallel & Distributed Computing**.
+
+## Highlights
+
+- **B.S. Information Technology** — PUCIT–FCIT, University of the Punjab (Class of 2027) · **CGPA: 3.88 / 4.0**
+- **AI Intern** — DigitalTribe.dev (Jun 2026 – Aug 2026)
+- **Teaching Assistant** — Parallel & Distributed Computing · Database Systems (under Dr. Asif Sohail)
+- **DSA** — 220+ problems solved on LeetCode
 - **HEC Honhaar Scholar** — Merit-based scholarship
-- **Teaching Assistant** — Database Systems, under Dr. Asif Sohail
-- **AI Software Engineering Intern**, DigitalTribe.dev
-- **Recipient** — PM Laptop Scheme
 
 ## Stack
 
-**Core**
+**Languages & Core**
 <br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**ML / AI**
+**AI, Computer Vision & LLMs**
 <br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-FF6B6B?style=flat-square&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Backend & infra**
+**Backend, Databases & Tools**
 <br>
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 <br>
 
-## GitHub stats
+## GitHub Stats
 
 <div align="center">
 
@@ -67,52 +72,46 @@ I build ML projects end-to-end, from training to live deployment. My recent work
 
 <br>
 
-## Projects worth a look
+## Featured Projects
 
-**[DRNet-B0](https://github.com/habibghulambheek/Diabetic_Retinopathy)**
-Diabetic retinopathy grading, fine-tuned EfficientNet-B0 on APTOS 2019, QWK of 0.904. Built custom Grad-CAM hooks so the model can show its work, tracked runs in Comet ML, deployed on HuggingFace Spaces.
-`PyTorch` `EfficientNet` `Grad-CAM` `Comet ML`
+**PK-VTON — Pakistan Virtual Try-On** *(Final Year Project · Private Repo)*
+End-to-end preprocessing pipeline for ~2,300 Pakistani apparel images (768×1024) fusing FASHN Human Parser, SCHP LIP-20, and DWPose keypoints with custom whole-body agnostic masking. Running GPU inference/training pipelines across VITON-HD, CatVTON, and IDM-VTON.
+`Python` `PyTorch` `DWPose` `VITON-HD` `CatVTON` `IDM-VTON`
 
-**[Music Generator](https://github.com/habibghulambheek/Irish_Music_Generator)**
-Deep learning model that composes Irish-style music. Started as a "can this even work" experiment.
-`TensorFlow` `Keras` `LSTM`
+**[DRNet-B0 — Diabetic Retinopathy Grading](https://github.com/habibghulambheek/Diabetic_Retinopathy)**
+Fine-tuned EfficientNet-B0 on APTOS 2019 (5-class imbalanced fundus dataset), reaching a Quadratic Weighted Kappa of 0.904. Implemented Grad-CAM from scratch using PyTorch hooks, tracked runs in Comet ML, and deployed live on HuggingFace Spaces via Gradio.
+`PyTorch` `EfficientNet-B0` `Grad-CAM` `Comet ML` `Gradio`
 
-**[Emotion-Based Music Recommender](https://github.com/habibghulambheek/Emotion-Based-Music-Recommender)**
-Reads your face, picks your next song. Desktop app, real-time facial expression detection.
-`OpenCV` `Python` `Face Detection`
+**[RAG Document Q&A Chatbot](https://github.com/habibghulambheek/YOUR_RAG_REPO)**
+Decoupled FastAPI REST backend (`/upload`, `/ask`, `/status`, `/clear`) and Streamlit UI for grounded Q&A over PDFs/TXTs with incremental Chroma indexing, file/page citations, confidence scores, and end-to-end automated tests.
+`Python` `FastAPI` `LangChain` `Chroma` `Streamlit` `Groq`
 
-**[Telecom Churn Detector](https://github.com/habibghulambheek/Churn_detector)**
-Predicts which customers are about to leave, wrapped in a Tkinter GUI so it's actually usable.
-`scikit-learn` `Pandas` `Tkinter`
-
-**[Digit Classifier](https://github.com/habibghulambheek/Digit_Classifier)**
-The classic MNIST CNN, but taken all the way to a full-stack web app instead of stopping at a notebook.
-`TensorFlow` `Keras` `Flask`
+**[LangGraph Workflow Agent](https://github.com/habibghulambheek/YOUR_LANGGRAPH_REPO)**
+Stateful multi-step backend assistant that classifies user intent, routes requests across summary, code, and general handlers, and reviews responses before returning them — exposed via FastAPI and Streamlit with automated tests.
+`Python` `FastAPI` `LangGraph` `Streamlit` `pytest`
 
 **[Eduvia](https://github.com/habibghulambheek/Eduvia)**
-Notes-sharing platform for students — upload, browse, and find course material by semester without digging through group chats.
+Full-stack notes-sharing platform for university students to upload, organize, and search course material by semester.
 `Node.js` `Express` `PostgreSQL`
-
-**[Hostel Management System](https://github.com/habibghulambheek/Hostel_Management_System)**
-Relational database system handling residents, rooms, fees, mess, and inventory for a hostel.
-`SQL` `Database Design`
 
 <br>
 
-## Also here
+## Earlier & Academic Projects
 
-- [LeetCode Solutions](https://github.com/habibghulambheek/leetcode-solutions) — DSA practice
-- [Regression Models from Scratch](https://github.com/habibghulambheek/Regression_Models_From_Scratch) — no sklearn, made it from scratch
-- [MalignoScan](https://github.com/habibghulambheek/MalignoScan) — breast cancer classification
-- [MemoryFlip](https://github.com/habibghulambheek/MemoryFlip) — a little mobile game
-- [TicTacToe](https://github.com/habibghulambheek/TicTacToe) — everyone's first game, had to have my own version
+- [Hostel Management System](https://github.com/habibghulambheek/Hostel_Management_System) — Relational SQL database system for residents, rooms, fees, mess, and inventory
+- [LeetCode Solutions](https://github.com/habibghulambheek/leetcode-solutions) — Data structures & algorithms practice (220+ solved)
+- [Regression Models from Scratch](https://github.com/habibghulambheek/Regression_Models_From_Scratch) — Implemented without scikit-learn
+- [Irish Music Generator](https://github.com/habibghulambheek/Irish_Music_Generator) — Sequence generation with TensorFlow/Keras LSTM
+- [Telecom Churn Detector](https://github.com/habibghulambheek/Churn_detector) — Customer churn prediction wrapped in a Tkinter desktop UI
+- [MalignoScan](https://github.com/habibghulambheek/MalignoScan) — Breast cancer classification
+- [Digit Classifier](https://github.com/habibghulambheek/Digit_Classifier) — MNIST CNN deployed as a Flask web app
 
 <br>
 
 <div align="center">
 
-Open to internships and AI/ML roles — always happy to talk about a project.
+Open to 2027 Graduate Software Engineering & Applied AI roles — always happy to talk about a project.
 
-HabibGhulam066@gmail.com · 0326-5903101
+HabibGhulam066@gmail.com
 
 </div>
